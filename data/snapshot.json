@@ -1,40 +1,40 @@
 {
-  "updated": "2026-12-22T03:23:30Z",
+  "updated": "2026-12-23T02:39:44Z",
   "assets": {
     "SPY": {
       "name": "SPDR S&P 500 ETF",
       "price": 731.48,
       "d24": 0.56,
       "ytd": 8.46,
-      "y5": 67.18
+      "y5": 66.15
     },
     "QQQ": {
       "name": "Invesco Nasdaq-100 ETF",
       "price": 677.99,
       "d24": 0.19,
       "ytd": 10.94,
-      "y5": 77.4
+      "y5": 76.08
     },
     "EWZ": {
       "name": "iShares MSCI Brazil ETF",
       "price": 30.13,
       "d24": 1.52,
       "ytd": -1.04,
-      "y5": 54.16
+      "y5": 55.0
     },
     "BTC": {
       "name": "Bitcoin / USD",
-      "price": 45579.48,
-      "d24": -1.78,
-      "ytd": -47.91,
-      "y5": -6.27
+      "price": 46947.17,
+      "d24": 4.36,
+      "ytd": -46.35,
+      "y5": -7.56
     },
     "GOLD": {
       "name": "Gold Futures (GC=F)",
-      "price": 3634.2,
-      "d24": -1.19,
-      "ytd": -16.28,
-      "y5": 103.18
+      "price": 3620.4,
+      "d24": -0.43,
+      "ytd": -16.6,
+      "y5": 100.89
     }
   }
 }
