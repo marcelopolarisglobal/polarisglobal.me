@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T02:40:23Z",
+  "updated": "2026-12-26T02:27:42Z",
   "assets": {
     "SPY": {
       "name": "SPDR S&P 500 ETF",
@@ -24,10 +24,10 @@
     },
     "BTC": {
       "name": "Bitcoin / USD",
-      "price": 49509.61,
-      "d24": 5.34,
-      "ytd": -43.42,
-      "y5": -1.82
+      "price": 50018.64,
+      "d24": 1.69,
+      "ytd": -42.84,
+      "y5": -1.56
     },
     "GOLD": {
       "name": "Gold Futures (GC=F)",
